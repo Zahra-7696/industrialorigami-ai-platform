@@ -14,7 +14,8 @@
     "projects": "项目",
     "research": "研究",
     "careers": "职业机会",
-    "collaborate": "合作"
+    "collaborate": "合作",
+    "staffHub": "员工 AI Hub"
   },
   "home": {
     "eyebrow": "人工智能 · 机器人 · 智能工程",
@@ -32,7 +33,8 @@
     "viewProject": "查看项目",
     "collaborateEyebrow": "合作",
     "collaborateTitle": "您有值得解决的问题吗？",
-    "collaborateDescription": "我们欢迎行业试点、研究合作、融资、投资和技术项目。"
+    "collaborateDescription": "我们欢迎行业试点、研究合作、融资、投资和技术项目。",
+    "knowledgeHubCta": "打开员工 AI Hub"
   },
   "about": {
     "eyebrow": "关于 IndustrialOrigami.AI",
@@ -408,8 +410,8 @@
         "title": "工业智能体 AI 平台",
         "menuDescription": "融合智能体、GenAI、RAG、LLM、工具与可溯源 QA 的受治理平台。",
         "category": "智能体与生成式 AI",
-        "status": "作品集架构与原型概念",
-        "statusDescription": "该项目目前作为作品集与未来服务概念展示，并不代表已经完成客户生产部署。",
+        "status": "已实现的私有员工平台",
+        "statusDescription": "这是一个正在运行的内部平台，已实现员工身份验证、可溯源 RAG、多智能体编排、日程与审批通信。下一步是生产级 HTTPS 部署。",
         "summary": "一个多语言工业 AI 平台，将可溯源知识检索与智能体工作流、工具使用、多模态交互和经过评估的 LLM 回答结合起来。",
         "overview": [
           "工业组织的重要知识往往分散在手册、政策、报告、技术规范、数据库和项目系统中。",
@@ -697,6 +699,32 @@
           ]
         }
       ]
+    },
+    "knowledgeHubShowcase": {
+      "eyebrow": "私有员工 AI 平台",
+      "title": "IOAI 多智能体 KnowledgeHub",
+      "description": "一个已运行的内部 AI 平台，用于可溯源工程知识、专业智能体工作流、日程安排以及需要人工审批的通信。",
+      "accessTitle": "仅限员工访问",
+      "accessDescription": "KnowledgeHub 不是公共聊天机器人。只有管理员创建的员工账号才能登录。公共网站只提供登录入口，不授予访问权限。",
+      "staffButton": "员工登录",
+      "securityTitle": "以隐私为核心的知识处理",
+      "securityPoints": [
+        "私有公司代码库和批准的技术文档仅在经过身份验证的环境中建立索引。",
+        "主要回答路径使用本地 Ollama 托管的 Qwen 模型，因此机密源材料无需发送到公共第三方模型端点。",
+        "MCP 代码库工具只读并受允许列表控制；敏感文件和路径遍历会被阻止。",
+        "日历和邮件副作用仍需明确人工批准。"
+      ],
+      "agentsTitle": "智能体架构",
+      "agentsDescription": "核心 LangGraph 工作流包含七个受控角色：Supervisor、Code、Document、Knowledge、Scheduling、Answer 和 Critic。另有独立的、需要审批的 Email / Invitation Agent 处理会议通信。",
+      "evaluationTitle": "可溯源回答与评估",
+      "evaluationDescription": "回答从已索引证据中检索、重排序并附带引用，同时检查引用有效性和覆盖率，必要时执行验证器或引用修复。检索使用 MRR、Recall@K、nDCG 和延迟进行评估。",
+      "screenshotsTitle": "运行中的系统",
+      "screenshotsDescription": "来自内部员工应用的公开安全截图。详细代码库路径、会话标识和员工联系方式已故意隐藏。",
+      "knowledgeShot": "可溯源 Knowledge Assistant",
+      "adminShot": "知识运维与检索评估",
+      "scheduleShot": "需要审批的日程工作流",
+      "nextcloudTitle": "日程与 Nextcloud",
+      "nextcloudDescription": "日程功能应保留。开发环境中的 Nextcloud 目前仅在本机运行，因此远程员工尚不能访问。生产环境可通过 HTTPS 独立部署 Nextcloud，让员工访问自己的日历，而 KnowledgeHub 使用专用 Scheduler 服务账号执行 Free/Busy 查询和经批准的事件操作。"
     }
   },
   "research": {
