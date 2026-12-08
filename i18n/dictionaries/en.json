@@ -14,7 +14,8 @@
     "projects": "Projects",
     "research": "Research",
     "careers": "Careers",
-    "collaborate": "Collaborate"
+    "collaborate": "Collaborate",
+    "staffHub": "Staff AI Hub"
   },
   "home": {
     "eyebrow": "AI · Robotics · Intelligent Engineering",
@@ -32,7 +33,8 @@
     "viewProject": "View project",
     "collaborateEyebrow": "Collaborate",
     "collaborateTitle": "Bring us a problem worth solving.",
-    "collaborateDescription": "We welcome industry pilots, research partnerships, funding and investment discussions, technical contributions and carefully scoped projects."
+    "collaborateDescription": "We welcome industry pilots, research partnerships, funding and investment discussions, technical contributions and carefully scoped projects.",
+    "knowledgeHubCta": "Open Staff AI Hub"
   },
   "about": {
     "eyebrow": "About IndustrialOrigami.AI",
@@ -405,49 +407,53 @@
       },
       {
         "slug": "industrial-agentic-ai-platform",
-        "title": "Industrial Agentic AI Platform",
-        "menuDescription": "A governed platform combining agents, GenAI, RAG, LLMs, tools and source-grounded QA.",
-        "category": "Agentic & Generative AI",
-        "status": "Portfolio architecture and prototype concept",
-        "statusDescription": "This project is presented as a portfolio and future service concept rather than a completed customer deployment.",
-        "summary": "A multilingual industrial AI platform that combines source-grounded knowledge retrieval with agentic workflows, tool use, multimodal interaction and evaluated LLM responses.",
+        "title": "IOAI Multi-Agent KnowledgeHub",
+        "menuDescription": "Private staff AI hub with local LLMs, cited RAG, specialist agents, scheduling and RBAC.",
+        "category": "Private Agentic AI & RAG",
+        "status": "Implemented private staff platform",
+        "statusDescription": "A working internal platform with authenticated staff access, grounded RAG, multi-agent orchestration, scheduling and approval-gated communications. Production HTTPS deployment is the next infrastructure step.",
+        "summary": "A private staff AI knowledge and workflow platform that indexes approved internal code and documents, answers with source citations, coordinates specialist agents, and supports human-approved scheduling and communication.",
         "overview": [
-          "Industrial organisations often store valuable knowledge across manuals, policies, reports, specifications, databases and project systems.",
-          "The platform combines modern RAG with hybrid retrieval, reranking and citations, then adds agentic orchestration so specialised agents can use tools, call APIs, coordinate tasks and preserve useful state across multi-step work.",
-          "The architecture is designed for responsible deployment with access controls, structured outputs, human approval where needed, tracing, feedback and evaluation rather than treating a fluent model response as proof of correctness."
+          "Industrial engineering knowledge is often fragmented across private repositories, technical documents and operational systems. The KnowledgeHub brings approved sources into one controlled, searchable internal workspace.",
+          "Its RAG pipeline combines structure-aware ingestion, BGE-M3 dense embeddings, BM25 sparse search, weighted hybrid fusion, reranking and parent-context expansion. Answers retain repository, commit, file, page, symbol or line provenance and expose citations back to supporting evidence.",
+          "The application is intentionally private. Staff authenticate through local RBAC, repository tools are read-only and allow-listed, local Ollama-hosted Qwen models provide the primary answer path, and calendar or email side effects require explicit human approval."
         ],
         "technology": [
-          "Next.js and TypeScript user experience",
-          "FastAPI or Node.js AI and tool services",
-          "PostgreSQL with pgvector or equivalent vector storage",
-          "Hybrid retrieval, metadata filters and reranking",
-          "LLM and multimodal model routing",
-          "Agent orchestration, tool calling and MCP-ready integrations",
-          "A2A-ready patterns for specialist agent collaboration",
-          "Tracing, evaluation, guardrails and source citation"
+          "Python 3.11, FastAPI and Pydantic v2",
+          "Next.js 16, React, TypeScript and Tailwind CSS",
+          "Qdrant local vector store with BGE-M3 dense embeddings",
+          "BM25 sparse retrieval, weighted hybrid fusion and BGE reranking",
+          "Ollama with local Qwen answer and verification models",
+          "LangGraph multi-agent orchestration with typed shared state",
+          "Model Context Protocol (MCP) read-only knowledge tools",
+          "SQLite for authentication, directory, audit and workflow state",
+          "Nextcloud / CalDAV Free/Busy and approval-gated event lifecycle",
+          "SMTP / iCalendar invitation workflow with Mailpit development testing",
+          "pytest, Ruff, strict mypy and retrieval evaluation metrics"
         ],
         "value": [
-          "Faster access to approved technical knowledge",
-          "Automation of multi-step knowledge workflows",
-          "More transparent answers with citations and evaluation",
-          "Reusable platform for internal and customer-facing AI",
-          "A controlled path from assistant prototypes to production agents"
+          "Keeps confidential engineering knowledge behind staff authentication",
+          "Provides cited answers instead of unsupported model claims",
+          "Reduces repeated manual searching across code and technical documents",
+          "Coordinates specialist agents through explicit, testable workflows",
+          "Supports safe calendar and communication actions with human approval",
+          "Remains zero-mandatory-license-cost and self-hostable"
         ],
         "roadmap": [
           {
-            "phase": "Phase 1",
-            "title": "Knowledge foundation",
-            "description": "Build ingestion, metadata, hybrid retrieval, reranking, permissions and source-aware QA."
+            "phase": "Implemented",
+            "title": "Knowledge and agent foundation",
+            "description": "Structure-aware ingestion, hybrid retrieval, reranking, cited RAG, MCP tools and LangGraph specialist agents are working."
           },
           {
-            "phase": "Phase 2",
-            "title": "Agentic workflows",
-            "description": "Add specialised agents, tool and API use, memory, multimodal inputs and approval points."
+            "phase": "Implemented",
+            "title": "Staff workflows and administration",
+            "description": "Authentication/RBAC, Next.js staff UI, repository operations, Nextcloud scheduling and approval-gated email workflows are working in development."
           },
           {
-            "phase": "Phase 3",
-            "title": "Production evaluation",
-            "description": "Add traces, automated and human evaluation, guardrails, monitoring, cost controls and deployment governance."
+            "phase": "Next",
+            "title": "Production hardening and deployment",
+            "description": "Complete staff identity provisioning, durable history/traces, HTTPS reverse proxy, persistent Nextcloud hosting, production SMTP, backups and monitored deployment."
           }
         ]
       },
@@ -697,6 +703,32 @@
           ]
         }
       ]
+    },
+    "knowledgeHubShowcase": {
+      "eyebrow": "Private staff AI platform",
+      "title": "IOAI Multi-Agent KnowledgeHub",
+      "description": "A working internal AI platform for source-grounded engineering knowledge, specialist-agent workflows, scheduling and approval-gated communication.",
+      "accessTitle": "Staff-only access",
+      "accessDescription": "The KnowledgeHub is not a public chatbot. Only administrator-created staff accounts can sign in. The public website links to the login page but does not grant access.",
+      "staffButton": "Staff sign in",
+      "securityTitle": "Private-by-design knowledge handling",
+      "securityPoints": [
+        "Private company repositories and approved technical documents are indexed behind authenticated access.",
+        "The primary answer path uses local Ollama-hosted Qwen models, so confidential source material does not need to be sent to public third-party model endpoints.",
+        "MCP repository tools are read-only and allow-listed; sensitive files and path traversal are blocked.",
+        "Calendar and email side effects still require explicit human approval."
+      ],
+      "agentsTitle": "Agent architecture",
+      "agentsDescription": "The core LangGraph workflow uses seven controlled roles: Supervisor, Code, Document, Knowledge, Scheduling, Answer and Critic. A separate approval-gated Email / Invitation Agent handles meeting communications.",
+      "evaluationTitle": "Grounding and evaluation",
+      "evaluationDescription": "Answers are retrieved from indexed source evidence, reranked, cited, checked for citation validity and coverage, and may pass through a verifier or citation-repair step. Retrieval is evaluated with MRR, Recall@K, nDCG and latency rather than relying on demos alone.",
+      "screenshotsTitle": "Working system",
+      "screenshotsDescription": "Public-safe screenshots from the internal staff application. Detailed repository paths, session identifiers and staff contact information are intentionally obscured.",
+      "knowledgeShot": "Grounded Knowledge Assistant",
+      "adminShot": "Knowledge Operations and retrieval evaluation",
+      "scheduleShot": "Approval-gated scheduling workflow",
+      "nextcloudTitle": "Scheduling and Nextcloud",
+      "nextcloudDescription": "Scheduling remains part of the product. In development, Nextcloud runs locally, so remote staff cannot access it yet. In production, staff can use a separately deployed HTTPS Nextcloud service for their calendars while KnowledgeHub uses a dedicated Scheduler service account for Free/Busy and approved event operations."
     }
   },
   "research": {
