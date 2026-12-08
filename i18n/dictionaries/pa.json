@@ -14,7 +14,8 @@
     "projects": "ਪ੍ਰੋਜੈਕਟ",
     "research": "ਖੋਜ",
     "careers": "ਕਰੀਅਰ",
-    "collaborate": "ਸਹਿਯੋਗ"
+    "collaborate": "ਸਹਿਯੋਗ",
+    "staffHub": "ਸਟਾਫ AI Hub"
   },
   "home": {
     "eyebrow": "AI · ਰੋਬੋਟਿਕਸ · ਇੰਟੈਲੀਜੈਂਟ ਇੰਜੀਨੀਅਰਿੰਗ",
@@ -32,7 +33,8 @@
     "viewProject": "ਪ੍ਰੋਜੈਕਟ ਵੇਖੋ",
     "collaborateEyebrow": "ਸਹਿਯੋਗ",
     "collaborateTitle": "ਸਾਡੇ ਕੋਲ ਹੱਲ ਕਰਨ ਯੋਗ ਸਮੱਸਿਆ ਲਿਆਓ।",
-    "collaborateDescription": "ਅਸੀਂ ਉਦਯੋਗਿਕ ਪਾਇਲਟਾਂ, ਖੋਜ ਭਾਗੀਦਾਰੀਆਂ, ਫੰਡਿੰਗ, ਨਿਵੇਸ਼ ਅਤੇ ਤਕਨੀਕੀ ਸਹਿਯੋਗ ਦਾ ਸਵਾਗਤ ਕਰਦੇ ਹਾਂ।"
+    "collaborateDescription": "ਅਸੀਂ ਉਦਯੋਗਿਕ ਪਾਇਲਟਾਂ, ਖੋਜ ਭਾਗੀਦਾਰੀਆਂ, ਫੰਡਿੰਗ, ਨਿਵੇਸ਼ ਅਤੇ ਤਕਨੀਕੀ ਸਹਿਯੋਗ ਦਾ ਸਵਾਗਤ ਕਰਦੇ ਹਾਂ।",
+    "knowledgeHubCta": "ਸਟਾਫ AI Hub ਖੋਲ੍ਹੋ"
   },
   "about": {
     "eyebrow": "IndustrialOrigami.AI ਬਾਰੇ",
@@ -408,8 +410,8 @@
         "title": "ਉਦਯੋਗਿਕ Agentic AI ਪਲੇਟਫਾਰਮ",
         "menuDescription": "GenAI, RAG, LLM, MCP, ਮਲਟੀ-ਏਜੈਂਟ ਵਰਕਫ਼ਲੋ, ਟੂਲ ਅਤੇ source-grounded QA ਲਈ ਇਕੀਕ੍ਰਿਤ ਪਲੇਟਫਾਰਮ।",
         "category": "Agentic ਅਤੇ Generative AI",
-        "status": "ਪੋਰਟਫੋਲਿਓ ਆਰਕੀਟੈਕਚਰ ਅਤੇ ਪ੍ਰੋਟੋਟਾਈਪ ਸੰਕਲਪ",
-        "statusDescription": "ਇਹ ਪਲੇਟਫਾਰਮ ਇੱਕ ਸੰਰਚਿਤ ਪ੍ਰੋਟੋਟਾਈਪ ਅਤੇ ਭਵਿੱਖੀ ਉਦਯੋਗਿਕ ਸੇਵਾ ਸੰਕਲਪ ਵਜੋਂ ਪੇਸ਼ ਕੀਤਾ ਗਿਆ ਹੈ।",
+        "status": "ਲਾਗੂ ਕੀਤਾ ਗਿਆ private staff platform",
+        "statusDescription": "ਇਹ ਇੱਕ working internal platform ਹੈ ਜਿਸ ਵਿੱਚ staff authentication, source-grounded RAG, multi-agent orchestration, scheduling ਅਤੇ approval-gated communication ਲਾਗੂ ਹਨ। ਅਗਲਾ infrastructure step production HTTPS deployment ਹੈ।",
         "summary": "ਇੱਕ ਬਹੁਭਾਸ਼ੀ ਉਦਯੋਗਿਕ AI ਪਲੇਟਫਾਰਮ ਜੋ source-grounded knowledge retrieval ਨੂੰ agentic workflows, MCP/tool integration, multimodal interaction ਅਤੇ evaluated LLM responses ਨਾਲ ਜੋੜਦਾ ਹੈ।",
         "overview": [
           "ਉਦਯੋਗਿਕ ਸੰਸਥਾਵਾਂ ਦਾ ਮਹੱਤਵਪੂਰਨ ਗਿਆਨ manuals, policies, specifications, reports, databases ਅਤੇ project systems ਵਿੱਚ ਵਿਖਰਿਆ ਹੋ ਸਕਦਾ ਹੈ।",
@@ -697,6 +699,32 @@
           ]
         }
       ]
+    },
+    "knowledgeHubShowcase": {
+      "eyebrow": "ਪ੍ਰਾਈਵੇਟ ਸਟਾਫ AI ਪਲੇਟਫਾਰਮ",
+      "title": "IOAI Multi-Agent KnowledgeHub",
+      "description": "ਇੱਕ ਚੱਲਦਾ ਅੰਦਰੂਨੀ AI ਪਲੇਟਫਾਰਮ ਜੋ source-grounded engineering knowledge, specialist-agent workflows, scheduling ਅਤੇ human-approved communication ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ।",
+      "accessTitle": "ਸਿਰਫ਼ ਸਟਾਫ ਲਈ ਪਹੁੰਚ",
+      "accessDescription": "KnowledgeHub ਕੋਈ public chatbot ਨਹੀਂ ਹੈ। ਕੇਵਲ administrator-created staff accounts ਲਾਗਇਨ ਕਰ ਸਕਦੇ ਹਨ। Public website ਸਿਰਫ਼ login page ਨਾਲ link ਕਰਦੀ ਹੈ, access ਨਹੀਂ ਦਿੰਦੀ।",
+      "staffButton": "ਸਟਾਫ ਲਾਗਇਨ",
+      "securityTitle": "Privacy-first knowledge handling",
+      "securityPoints": [
+        "Private company repositories ਅਤੇ approved technical documents authenticated access ਦੇ ਪਿੱਛੇ index ਹੁੰਦੇ ਹਨ।",
+        "Primary answer path local Ollama-hosted Qwen models ਵਰਤਦਾ ਹੈ, ਇਸ ਲਈ confidential source material ਨੂੰ public third-party model endpoints ਤੇ ਭੇਜਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
+        "MCP repository tools read-only ਅਤੇ allow-listed ਹਨ; sensitive files ਅਤੇ path traversal block ਕੀਤੇ ਜਾਂਦੇ ਹਨ।",
+        "Calendar ਅਤੇ email side effects ਲਈ explicit human approval ਲਾਜ਼ਮੀ ਰਹਿੰਦਾ ਹੈ।"
+      ],
+      "agentsTitle": "Agent architecture",
+      "agentsDescription": "Core LangGraph workflow ਵਿੱਚ ਸੱਤ controlled roles ਹਨ: Supervisor, Code, Document, Knowledge, Scheduling, Answer ਅਤੇ Critic। Meeting communication ਲਈ ਇੱਕ ਵੱਖਰਾ approval-gated Email / Invitation Agent ਹੈ।",
+      "evaluationTitle": "Grounding ਅਤੇ evaluation",
+      "evaluationDescription": "Answers indexed evidence ਤੋਂ retrieve ਅਤੇ rerank ਹੁੰਦੇ ਹਨ, citations ਨਾਲ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ ਅਤੇ citation validity/coverage ਚੈਕ ਹੁੰਦੀ ਹੈ। ਲੋੜ ਪੈਣ ਤੇ verifier ਜਾਂ citation-repair ਚਲਦਾ ਹੈ। Retrieval ਨੂੰ MRR, Recall@K, nDCG ਅਤੇ latency ਨਾਲ evaluate ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+      "screenshotsTitle": "Working system",
+      "screenshotsDescription": "Internal staff application ਦੇ public-safe screenshots। Detailed repository paths, session identifiers ਅਤੇ staff contact information ਜਾਣਬੁੱਝ ਕੇ ਓਹਲੇ ਕੀਤੇ ਗਏ ਹਨ।",
+      "knowledgeShot": "Grounded Knowledge Assistant",
+      "adminShot": "Knowledge Operations ਅਤੇ retrieval evaluation",
+      "scheduleShot": "Approval-gated scheduling workflow",
+      "nextcloudTitle": "Scheduling ਅਤੇ Nextcloud",
+      "nextcloudDescription": "Scheduling ਨੂੰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। Development ਵਿੱਚ Nextcloud local ਹੈ, ਇਸ ਲਈ remote staff ਅਜੇ access ਨਹੀਂ ਕਰ ਸਕਦਾ। Production ਵਿੱਚ HTTPS ਰਾਹੀਂ ਵੱਖਰਾ Nextcloud deploy ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ ਤਾਂ ਜੋ staff ਆਪਣੇ calendars ਵਰਤ ਸਕਣ, ਜਦੋਂ ਕਿ KnowledgeHub dedicated Scheduler service account ਨਾਲ Free/Busy ਅਤੇ approved event operations ਕਰੇ।"
     }
   },
   "research": {
