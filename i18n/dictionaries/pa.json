@@ -407,49 +407,53 @@
       },
       {
         "slug": "industrial-agentic-ai-platform",
-        "title": "ਉਦਯੋਗਿਕ Agentic AI ਪਲੇਟਫਾਰਮ",
-        "menuDescription": "GenAI, RAG, LLM, MCP, ਮਲਟੀ-ਏਜੈਂਟ ਵਰਕਫ਼ਲੋ, ਟੂਲ ਅਤੇ source-grounded QA ਲਈ ਇਕੀਕ੍ਰਿਤ ਪਲੇਟਫਾਰਮ।",
-        "category": "Agentic ਅਤੇ Generative AI",
+        "title": "IOAI Multi-Agent KnowledgeHub",
+        "menuDescription": "Private staff AI hub with local LLMs, cited RAG, specialist agents, scheduling and RBAC.",
+        "category": "Private Agentic AI & RAG",
         "status": "ਲਾਗੂ ਕੀਤਾ ਗਿਆ private staff platform",
         "statusDescription": "ਇਹ ਇੱਕ working internal platform ਹੈ ਜਿਸ ਵਿੱਚ staff authentication, source-grounded RAG, multi-agent orchestration, scheduling ਅਤੇ approval-gated communication ਲਾਗੂ ਹਨ। ਅਗਲਾ infrastructure step production HTTPS deployment ਹੈ।",
-        "summary": "ਇੱਕ ਬਹੁਭਾਸ਼ੀ ਉਦਯੋਗਿਕ AI ਪਲੇਟਫਾਰਮ ਜੋ source-grounded knowledge retrieval ਨੂੰ agentic workflows, MCP/tool integration, multimodal interaction ਅਤੇ evaluated LLM responses ਨਾਲ ਜੋੜਦਾ ਹੈ।",
+        "summary": "ਸਟਾਫ਼ ਲਈ private AI knowledge ਅਤੇ workflow platform ਜੋ approved internal code ਅਤੇ documents index ਕਰਦਾ ਹੈ, source citations ਨਾਲ answer ਕਰਦਾ ਹੈ, specialist agents coordinate ਕਰਦਾ ਹੈ ਅਤੇ human-approved scheduling/communication support ਕਰਦਾ ਹੈ।",
         "overview": [
-          "ਉਦਯੋਗਿਕ ਸੰਸਥਾਵਾਂ ਦਾ ਮਹੱਤਵਪੂਰਨ ਗਿਆਨ manuals, policies, specifications, reports, databases ਅਤੇ project systems ਵਿੱਚ ਵਿਖਰਿਆ ਹੋ ਸਕਦਾ ਹੈ।",
-          "ਪਲੇਟਫਾਰਮ RAG, hybrid retrieval, reranking ਅਤੇ citations ਨਾਲ ਜਾਣਕਾਰੀ ਲੱਭਦਾ ਹੈ ਅਤੇ agent orchestration ਰਾਹੀਂ ਖਾਸ ਏਜੈਂਟਾਂ ਨੂੰ tools ਅਤੇ APIs ਵਰਤਣ, multi-step ਕੰਮ ਚਲਾਉਣ ਅਤੇ ਲੋੜੀਂਦਾ state ਸੰਭਾਲਣ ਦੀ ਸਮਰੱਥਾ ਦਿੰਦਾ ਹੈ।",
-          "Responsible deployment ਲਈ access control, structured outputs, human approval, tracing, feedback, evaluation ਅਤੇ guardrails ਸ਼ਾਮਲ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।"
+          "Industrial engineering knowledge private repositories, technical documents ਅਤੇ operational systems ਵਿੱਚ ਵਿਖਰੀ ਹੋ ਸਕਦੀ ਹੈ। KnowledgeHub approved sources ਨੂੰ ਇੱਕ controlled, searchable internal workspace ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ।",
+          "RAG pipeline structure-aware ingestion, BGE-M3 dense embeddings, BM25 sparse search, weighted hybrid fusion, reranking ਅਤੇ parent-context expansion ਵਰਤਦੀ ਹੈ। Answers repository, commit, file, page, symbol ਜਾਂ line provenance ਸੰਭਾਲਦੇ ਹਨ।",
+          "Application private-by-design ਹੈ। Staff local RBAC ਨਾਲ authenticate ਕਰਦੇ ਹਨ, repository tools MCP ਰਾਹੀਂ allow-listed ਅਤੇ read-only ਹਨ, local Ollama/Qwen primary answer path ਹੈ, ਅਤੇ calendar/email side effects ਲਈ explicit human approval ਲਾਜ਼ਮੀ ਹੈ।"
         ],
         "technology": [
-          "Next.js ਅਤੇ TypeScript user experience",
-          "FastAPI ਜਾਂ Node.js AI ਅਤੇ tool services",
-          "PostgreSQL ਅਤੇ pgvector ਜਾਂ ਸਮਾਨ vector storage",
-          "Hybrid retrieval, metadata filters ਅਤੇ reranking",
-          "LLM ਅਤੇ multimodal model routing",
-          "Agent orchestration, tool calling ਅਤੇ MCP-ready integrations",
-          "ਮਾਹਰ agents ਦੇ ਸਹਿਯੋਗ ਲਈ A2A-ready patterns",
-          "Tracing, evaluation, guardrails ਅਤੇ source citation"
+          "Python 3.11, FastAPI ਅਤੇ Pydantic v2",
+          "Next.js 16, React, TypeScript ਅਤੇ Tailwind CSS",
+          "Qdrant local vector store with BGE-M3 embeddings",
+          "BM25, weighted hybrid fusion ਅਤੇ BGE reranking",
+          "Ollama with local Qwen answer ਅਤੇ verification models",
+          "LangGraph multi-agent orchestration with typed shared state",
+          "MCP read-only knowledge tools",
+          "SQLite for authentication, directory, audit ਅਤੇ workflow state",
+          "Nextcloud / CalDAV Free/Busy ਅਤੇ approval-gated event lifecycle",
+          "SMTP / iCalendar invitations with Mailpit development testing",
+          "pytest, Ruff, strict mypy ਅਤੇ retrieval evaluation metrics"
         ],
         "value": [
-          "ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਤਕਨੀਕੀ ਗਿਆਨ ਤੱਕ ਤੇਜ਼ ਪਹੁੰਚ",
-          "ਕਈ ਕਦਮਾਂ ਵਾਲੇ knowledge workflows ਦੀ ਆਟੋਮੇਸ਼ਨ",
-          "Citations ਅਤੇ evaluation ਨਾਲ ਹੋਰ ਪਾਰਦਰਸ਼ੀ ਜਵਾਬ",
-          "ਅੰਦਰੂਨੀ ਅਤੇ customer-facing AI ਲਈ reusable platform",
-          "Assistant ਤੋਂ production agent ਤੱਕ ਨਿਯੰਤਰਿਤ ਵਿਕਾਸ"
+          "Confidential engineering knowledge staff authentication ਪਿੱਛੇ ਰੱਖਦਾ ਹੈ",
+          "Unsupported model claims ਦੀ ਥਾਂ cited answers ਦਿੰਦਾ ਹੈ",
+          "Code ਅਤੇ technical documents ਵਿੱਚ repeated manual searching ਘਟਾਉਂਦਾ ਹੈ",
+          "Specialist agents ਨੂੰ explicit, testable workflows ਵਿੱਚ coordinate ਕਰਦਾ ਹੈ",
+          "Calendar ਅਤੇ communication actions ਨੂੰ human approval ਨਾਲ safe ਰੱਖਦਾ ਹੈ",
+          "Zero-mandatory-license-cost ਅਤੇ self-hostable ਰਹਿੰਦਾ ਹੈ"
         ],
         "roadmap": [
           {
-            "phase": "ਪੜਾਅ 1",
-            "title": "ਗਿਆਨ ਦੀ ਬੁਨਿਆਦ",
-            "description": "Ingestion, metadata, hybrid retrieval, reranking, permissions ਅਤੇ source-aware QA ਤਿਆਰ ਕਰੋ।"
+            "phase": "Implemented",
+            "title": "Knowledge and agent foundation",
+            "description": "Structure-aware ingestion, hybrid retrieval, reranking, cited RAG, MCP tools ਅਤੇ LangGraph agents ਕੰਮ ਕਰ ਰਹੇ ਹਨ।"
           },
           {
-            "phase": "ਪੜਾਅ 2",
-            "title": "Agentic workflows",
-            "description": "Specialised agents, tools/APIs, MCP integrations, memory, multimodal inputs ਅਤੇ approval points ਜੋੜੋ।"
+            "phase": "Implemented",
+            "title": "Staff workflows and administration",
+            "description": "Authentication/RBAC, Next.js staff UI, repository operations, Nextcloud scheduling ਅਤੇ approval-gated email development ਵਿੱਚ ਕੰਮ ਕਰ ਰਹੇ ਹਨ।"
           },
           {
-            "phase": "ਪੜਾਅ 3",
-            "title": "ਉਤਪਾਦਨ-ਪੱਧਰੀ ਮੁਲਾਂਕਣ",
-            "description": "Tracing, automated/human evaluation, guardrails, monitoring, cost controls ਅਤੇ deployment governance ਜੋੜੋ।"
+            "phase": "Next",
+            "title": "Production hardening and deployment",
+            "description": "Staff identity provisioning, durable history/traces, HTTPS reverse proxy, persistent Nextcloud, production SMTP, backups ਅਤੇ monitoring ਪੂਰੇ ਕਰਨੇ ਹਨ।"
           }
         ]
       },
