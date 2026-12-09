@@ -6,6 +6,7 @@ import { useState } from "react";
 
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
+import { knowledgeHubUrl } from "@/lib/knowledgehub";
 
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { NavigationDropdown } from "./NavigationDropdown";
@@ -105,6 +106,15 @@ export function SiteHeader({ locale, dictionary }: SiteHeaderProps) {
           >
             {dictionary.navigation.collaborate}
           </Link>
+
+          <a
+            href={knowledgeHubUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-xl border border-brand-orange/60 px-3 py-2 text-sm font-black text-brand-gold transition hover:border-brand-gold hover:bg-white/5"
+          >
+            🔒 {dictionary.navigation.staffHub} ↗
+          </a>
         </nav>
 
         <div className="flex shrink-0 items-center gap-3">
@@ -205,6 +215,16 @@ export function SiteHeader({ locale, dictionary }: SiteHeaderProps) {
             >
               {dictionary.navigation.collaborate}
             </Link>
+
+            <a
+              href={knowledgeHubUrl}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-xl border border-brand-orange/40 px-4 py-3 font-black text-brand-gold hover:bg-white/8"
+            >
+              🔒 {dictionary.navigation.staffHub} ↗
+            </a>
           </div>
         </nav>
       ) : null}
