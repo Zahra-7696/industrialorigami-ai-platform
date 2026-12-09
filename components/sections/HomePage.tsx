@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
+import { knowledgeHubUrl } from "@/lib/knowledgehub";
 
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
@@ -64,6 +65,15 @@ export function HomePage({ locale, dictionary }: HomePageProps) {
               >
                 {content.projectCta}
               </Link>
+
+              <a
+                href={knowledgeHubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="button-secondary-dark"
+              >
+                🔒 {content.knowledgeHubCta} ↗
+              </a>
             </div>
           </div>
 
