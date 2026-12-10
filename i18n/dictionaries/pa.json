@@ -414,7 +414,7 @@
         "statusDescription": "ਇਹ ਇੱਕ working internal platform ਹੈ ਜਿਸ ਵਿੱਚ staff authentication, source-grounded RAG, multi-agent orchestration, scheduling ਅਤੇ approval-gated communication ਲਾਗੂ ਹਨ। ਅਗਲਾ infrastructure step production HTTPS deployment ਹੈ।",
         "summary": "ਸਟਾਫ਼ ਲਈ private AI knowledge ਅਤੇ workflow platform ਜੋ approved internal code ਅਤੇ documents index ਕਰਦਾ ਹੈ, source citations ਨਾਲ answer ਕਰਦਾ ਹੈ, specialist agents coordinate ਕਰਦਾ ਹੈ ਅਤੇ human-approved scheduling/communication support ਕਰਦਾ ਹੈ।",
         "overview": [
-          "Industrial engineering knowledge private repositories, technical documents ਅਤੇ operational systems ਵਿੱਚ ਵਿਖਰੀ ਹੋ ਸਕਦੀ ਹੈ। KnowledgeHub approved sources ਨੂੰ ਇੱਕ controlled, searchable internal workspace ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ।",
+          "Company documents ਅਤੇ source code ਦੀ privacy ਲਈ ਅਸੀਂ ਨਹੀਂ ਚਾਹੁੰਦੇ ਸੀ ਕਿ confidential material ਦੀ routine analysis public AI assistants ਨੂੰ ਭੇਜਣ 'ਤੇ ਨਿਰਭਰ ਹੋਵੇ। ਇਸ ਲਈ ਅਸੀਂ IOAI Multi-Agent KnowledgeHub ਇੱਕ controlled internal platform ਵਜੋਂ ਬਣਾਇਆ, ਜਿੱਥੇ approved repositories ਅਤੇ technical documents private, staff-authenticated workflow ਵਿੱਚ index ਅਤੇ analyse ਕੀਤੇ ਜਾਂਦੇ ਹਨ।",
           "RAG pipeline structure-aware ingestion, BGE-M3 dense embeddings, BM25 sparse search, weighted hybrid fusion, reranking ਅਤੇ parent-context expansion ਵਰਤਦੀ ਹੈ। Answers repository, commit, file, page, symbol ਜਾਂ line provenance ਸੰਭਾਲਦੇ ਹਨ।",
           "Application private-by-design ਹੈ। Staff local RBAC ਨਾਲ authenticate ਕਰਦੇ ਹਨ, repository tools MCP ਰਾਹੀਂ allow-listed ਅਤੇ read-only ਹਨ, local Ollama/Qwen primary answer path ਹੈ, ਅਤੇ calendar/email side effects ਲਈ explicit human approval ਲਾਜ਼ਮੀ ਹੈ।"
         ],
