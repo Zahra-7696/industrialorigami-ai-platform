@@ -183,6 +183,22 @@ export function AgenticAiPlatformPage({
 
       <section className="section-white pt-8 sm:pt-10">
         <div className="site-container">
+          <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-brand-950 shadow-xl">
+            <Image
+              src="/projects/industrial-agentic-ai-platform.png"
+              alt="IOAI Multi-Agent KnowledgeHub architecture visual"
+              width={1448}
+              height={1086}
+              priority
+              unoptimized
+              className="aspect-[16/7.5] h-auto w-full object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="section-white pt-10">
+        <div className="site-container">
           <div className="grid gap-5 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="soft-panel rounded-[2rem] p-7">
               <p className="page-eyebrow">{text.access}</p>
@@ -310,7 +326,7 @@ export function AgenticAiPlatformPage({
             description={text.screenshotsCopy}
             centered
           />
-          <div className="mt-10 grid gap-8">
+          <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {screenshots.map((screenshot) => (
               <figure
                 key={screenshot.src}
@@ -322,9 +338,9 @@ export function AgenticAiPlatformPage({
                   width={screenshot.width}
                   height={screenshot.height}
                   unoptimized
-                  className="h-auto w-full"
+                  className="aspect-[16/10] h-auto w-full object-cover object-top"
                 />
-                <figcaption className="border-t border-white/10 px-6 py-4 text-sm font-bold text-slate-200">
+                <figcaption className="border-t border-white/10 px-5 py-4 text-sm font-bold text-slate-200">
                   {text[screenshot.key]}
                 </figcaption>
               </figure>
@@ -333,38 +349,6 @@ export function AgenticAiPlatformPage({
         </div>
       </section>
 
-      <section className="section-space section-white">
-        <div className="site-container">
-          <SectionHeading
-            eyebrow={content.roadmapEyebrow}
-            title={content.roadmapTitle}
-          />
-          <div className="mt-10 grid gap-5 md:grid-cols-3">
-            {project.roadmap.map((step) => (
-              <article key={step.title} className="light-card rounded-3xl p-6">
-                <p className="page-eyebrow">{step.phase}</p>
-                <h3 className="mt-4 text-xl font-black text-brand-900">
-                  {step.title}
-                </h3>
-                <p className="mt-3 leading-7 text-slate-600">
-                  {step.description}
-                </p>
-              </article>
-            ))}
-          </div>
-          <div className="mt-10 text-center">
-            <a
-              href={knowledgeHubUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="button-primary"
-            >
-              🔒 {text.openHub} ↗
-            </a>
-            <p className="mt-3 text-sm text-slate-500">{text.staffOnly}</p>
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
