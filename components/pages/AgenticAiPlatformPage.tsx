@@ -332,14 +332,22 @@ export function AgenticAiPlatformPage({
                 key={screenshot.src}
                 className="overflow-hidden rounded-[2rem] border border-slate-200 bg-brand-950 shadow-xl"
               >
-                <Image
-                  src={screenshot.src}
-                  alt={text[screenshot.key]}
-                  width={screenshot.width}
-                  height={screenshot.height}
-                  unoptimized
-                  className="aspect-[16/10] h-auto w-full object-cover object-top"
-                />
+                <a
+                  href={screenshot.src}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open ${text[screenshot.key]} at full size`}
+                  className="block bg-brand-950"
+                >
+                  <Image
+                    src={screenshot.src}
+                    alt={text[screenshot.key]}
+                    width={screenshot.width}
+                    height={screenshot.height}
+                    unoptimized
+                    className="aspect-[16/10] h-auto w-full object-contain object-top transition hover:opacity-95"
+                  />
+                </a>
                 <figcaption className="border-t border-white/10 px-5 py-4 text-sm font-bold text-slate-200">
                   {text[screenshot.key]}
                 </figcaption>
