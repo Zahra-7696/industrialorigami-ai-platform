@@ -146,19 +146,19 @@ const labels: Record<
 
 const screenshots = [
   {
-    src: "/projects/knowledgehub/knowledge-assistant.webp",
+    src: "/projects/knowledgehub/knowledge-assistant.png",
     key: "knowledge" as const,
     width: 2048,
     height: 819,
   },
   {
-    src: "/projects/knowledgehub/knowledge-operations.webp",
+    src: "/projects/knowledgehub/knowledge-operations.png",
     key: "operations" as const,
     width: 2048,
     height: 1046,
   },
   {
-    src: "/projects/knowledgehub/schedule-workflow.webp",
+    src: "/projects/knowledgehub/schedule-workflow.png",
     key: "scheduling" as const,
     width: 2048,
     height: 1267,
@@ -185,10 +185,10 @@ export function AgenticAiPlatformPage({
         <div className="site-container">
           <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-brand-950 shadow-xl">
             <Image
-              src="/projects/industrial-agentic-ai-platform.png"
+              src="/projects/knowledgehub/knowledgehub-hero.png"
               alt="IOAI Multi-Agent KnowledgeHub architecture visual"
-              width={1448}
-              height={1086}
+              width={1536}
+              height={1024}
               priority
               unoptimized
               className="aspect-[16/7.5] h-auto w-full object-cover"
