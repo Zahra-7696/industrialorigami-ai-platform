@@ -53,7 +53,7 @@ The public project page explains the architecture, technologies, evaluation appr
 Website link configuration:
 
 ```env
-NEXT_PUBLIC_KNOWLEDGEHUB_URL=https://hub.industrialorigami.ai/login
+NEXT_PUBLIC_KNOWLEDGEHUB_URL=/[lang]/staff-knowledgehub
 ```
 
 During local development, this may instead point to:
@@ -1357,3 +1357,24 @@ This website and technology platform were designed and developed by **Zahra Tora
 The project demonstrates multilingual full-stack development, artificial intelligence integration, cloud architecture, DevOps, testing, monitoring, data visualisation, server-side form handling, file upload workflows, external engineering-platform integration, and technical product design using technologies including Next.js, React, TypeScript, Node.js, Python, PostgreSQL, Docker, Kubernetes, GitHub Actions, AWS, Agentic AI, Generative AI, RAG, question-answering systems, and Large Language Models.
 
 The wider IndustrialOrigami.AI ecosystem also includes the separately deployed **RML Lab** at `https://rml.industrialorigami.ai/`, connected from this website as a live research, modelling, simulation, and engineering workspace.
+
+
+---
+
+## Staff KnowledgeHub local launcher
+
+The public website does not host the private AI runtime. The Staff KnowledgeHub buttons route to:
+
+```text
+/[lang]/staff-knowledgehub
+```
+
+That page provides two paths:
+
+1. **Already configured:** open the local Hub at `http://127.0.0.1:3001/login`.
+2. **First time on this computer:** run the one-time PowerShell bootstrap hosted at `/downloads/install-knowledgehub.ps1`.
+
+The bootstrap requires an authorised GitHub account before it can clone the private KnowledgeHub repository. The private source repository is never made public by the website.
+
+The default zero-cost runtime model is local per authorised Windows PC. Shared team scheduling requires one shared online CalDAV/Nextcloud service; separate local Nextcloud instances are not treated as one shared calendar.
+
