@@ -1,8 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
-import { knowledgeHubUrl } from "@/lib/knowledgehub";
 
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -209,14 +209,12 @@ export function AgenticAiPlatformPage({
                 {text.accessCopy}
               </p>
             </div>
-            <a
-              href={knowledgeHubUrl}
-              target="_blank"
-              rel="noreferrer"
+            <Link
+              href={`/${locale}/staff-knowledgehub`}
               className="button-primary justify-center"
             >
-              🔒 {text.openHub} ↗
-            </a>
+              🔒 {text.openHub} →
+            </Link>
           </div>
         </div>
       </section>
