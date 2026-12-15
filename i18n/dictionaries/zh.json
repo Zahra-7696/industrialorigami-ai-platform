@@ -14,7 +14,8 @@
     "projects": "项目",
     "research": "研究",
     "careers": "职业机会",
-    "collaborate": "合作"
+    "collaborate": "合作",
+    "staffHub": "员工 AI Hub"
   },
   "home": {
     "eyebrow": "人工智能 · 机器人 · 智能工程",
@@ -32,7 +33,8 @@
     "viewProject": "查看项目",
     "collaborateEyebrow": "合作",
     "collaborateTitle": "您有值得解决的问题吗？",
-    "collaborateDescription": "我们欢迎行业试点、研究合作、融资、投资和技术项目。"
+    "collaborateDescription": "我们欢迎行业试点、研究合作、融资、投资和技术项目。",
+    "knowledgeHubCta": "打开员工 AI Hub"
   },
   "about": {
     "eyebrow": "关于 IndustrialOrigami.AI",
@@ -405,49 +407,53 @@
       },
       {
         "slug": "industrial-agentic-ai-platform",
-        "title": "工业智能体 AI 平台",
-        "menuDescription": "融合智能体、GenAI、RAG、LLM、工具与可溯源 QA 的受治理平台。",
-        "category": "智能体与生成式 AI",
-        "status": "作品集架构与原型概念",
-        "statusDescription": "该项目目前作为作品集与未来服务概念展示，并不代表已经完成客户生产部署。",
-        "summary": "一个多语言工业 AI 平台，将可溯源知识检索与智能体工作流、工具使用、多模态交互和经过评估的 LLM 回答结合起来。",
+        "title": "IOAI Multi-Agent KnowledgeHub",
+        "menuDescription": "私有员工 AI Hub，使用本地 LLM、带引用的 RAG、专业代理、日程和 RBAC。",
+        "category": "私有 Agentic AI 与 RAG",
+        "status": "已实现的私有员工平台",
+        "statusDescription": "这是一个正在运行的内部平台，已实现员工身份验证、可溯源 RAG、多智能体编排、日程与审批通信。下一步是生产级 HTTPS 部署。",
+        "summary": "面向员工的私有 AI 知识与工作流平台，可索引经批准的内部代码和文档，以来源引用回答问题，协调专业代理，并支持需要人工批准的日程与通信。",
         "overview": [
-          "工业组织的重要知识往往分散在手册、政策、报告、技术规范、数据库和项目系统中。",
-          "该平台将现代 RAG 与混合检索、重排序和引用结合，再加入智能体编排，使专业智能体能够调用工具和 API、协同任务并处理多步骤工作。",
-          "架构强调负责任部署，包括访问控制、结构化输出、必要时的人工审批、追踪、反馈与评估，而不是把流畅回答等同于正确答案。"
+          "为了保护公司文档和源代码的隐私，我们不希望日常分析依赖把机密材料发送给公共 AI 助手。因此我们构建了 IOAI Multi-Agent KnowledgeHub，让经批准的代码库和技术文档在受控、仅限员工认证访问的私有环境中进行索引和分析。",
+          "RAG 流程包含结构化摄取、BGE-M3 稠密嵌入、BM25 稀疏检索、加权混合融合、重排序和父级上下文扩展。回答保留代码库、提交、文件、页面、符号或行级来源，并展示可核查证据。",
+          "系统按私有内部应用设计。员工通过本地 RBAC 认证，仓库工具通过 MCP 采用白名单只读访问，本地 Ollama/Qwen 是主要回答路径，任何日历或邮件副作用都需要明确人工批准。"
         ],
         "technology": [
-          "Next.js 与 TypeScript 用户体验",
-          "FastAPI 或 Node.js AI 与工具服务",
-          "PostgreSQL 与 pgvector 或同类向量存储",
-          "混合检索、元数据过滤与重排序",
-          "LLM 与多模态模型路由",
-          "智能体编排、工具调用与 MCP 就绪集成",
-          "面向专业智能体协作的 A2A 就绪模式",
-          "追踪、评估、护栏与来源引用"
+          "Python 3.11、FastAPI 与 Pydantic v2",
+          "Next.js 16、React、TypeScript 与 Tailwind CSS",
+          "Qdrant 本地向量库与 BGE-M3 稠密嵌入",
+          "BM25、加权混合融合与 BGE 重排序",
+          "Ollama 与本地 Qwen 回答/验证模型",
+          "LangGraph 多智能体编排与类型化共享状态",
+          "MCP 只读知识工具",
+          "SQLite 用于认证、目录、审计和工作流状态",
+          "Nextcloud / CalDAV Free/Busy 与审批式事件生命周期",
+          "SMTP / iCalendar 邀请流程，开发环境使用 Mailpit",
+          "pytest、Ruff、严格 mypy 与检索评估指标"
         ],
         "value": [
-          "更快访问已批准的技术知识",
-          "自动化多步骤知识工作流",
-          "通过引用和评估提高回答透明度",
-          "可复用的内部与客户型 AI 平台",
-          "从助手原型到生产智能体的受控演进路径"
+          "将机密工程知识保留在员工认证之后",
+          "提供有来源引用的回答而不是无依据模型结论",
+          "减少跨代码与技术文档的重复人工搜索",
+          "通过显式、可测试的工作流协调专业代理",
+          "通过人工批准保障日历与通信操作",
+          "保持零强制许可成本并支持自托管"
         ],
         "roadmap": [
           {
-            "phase": "阶段 1",
-            "title": "知识基础",
-            "description": "构建摄取、元数据、混合检索、重排序、权限和可溯源 QA。"
+            "phase": "已实现",
+            "title": "知识与代理基础",
+            "description": "结构化摄取、混合检索、重排序、带引用 RAG、MCP 工具和 LangGraph 专业代理已经工作。"
           },
           {
-            "phase": "阶段 2",
-            "title": "智能体工作流",
-            "description": "加入专业智能体、工具/API 使用、记忆、多模态输入和审批节点。"
+            "phase": "已实现",
+            "title": "员工工作流与管理",
+            "description": "认证/RBAC、Next.js 员工界面、仓库运维、Nextcloud 日程和审批式邮件流程已在开发环境运行。"
           },
           {
-            "phase": "阶段 3",
-            "title": "生产级评估",
-            "description": "加入追踪、自动与人工评估、护栏、监控、成本控制和部署治理。"
+            "phase": "下一步",
+            "title": "生产加固与部署",
+            "description": "完成员工身份配置、持久历史/追踪、HTTPS 反向代理、持久化 Nextcloud、生产 SMTP、备份与监控部署。"
           }
         ]
       },
@@ -697,6 +703,32 @@
           ]
         }
       ]
+    },
+    "knowledgeHubShowcase": {
+      "eyebrow": "私有员工 AI 平台",
+      "title": "IOAI 多智能体 KnowledgeHub",
+      "description": "一个已运行的内部 AI 平台，用于可溯源工程知识、专业智能体工作流、日程安排以及需要人工审批的通信。",
+      "accessTitle": "仅限员工访问",
+      "accessDescription": "KnowledgeHub 不是公共聊天机器人。只有管理员创建的员工账号才能登录。公共网站只提供登录入口，不授予访问权限。",
+      "staffButton": "员工登录",
+      "securityTitle": "以隐私为核心的知识处理",
+      "securityPoints": [
+        "私有公司代码库和批准的技术文档仅在经过身份验证的环境中建立索引。",
+        "主要回答路径使用本地 Ollama 托管的 Qwen 模型，因此机密源材料无需发送到公共第三方模型端点。",
+        "MCP 代码库工具只读并受允许列表控制；敏感文件和路径遍历会被阻止。",
+        "日历和邮件副作用仍需明确人工批准。"
+      ],
+      "agentsTitle": "智能体架构",
+      "agentsDescription": "核心 LangGraph 工作流包含七个受控角色：Supervisor、Code、Document、Knowledge、Scheduling、Answer 和 Critic。另有独立的、需要审批的 Email / Invitation Agent 处理会议通信。",
+      "evaluationTitle": "可溯源回答与评估",
+      "evaluationDescription": "回答从已索引证据中检索、重排序并附带引用，同时检查引用有效性和覆盖率，必要时执行验证器或引用修复。检索使用 MRR、Recall@K、nDCG 和延迟进行评估。",
+      "screenshotsTitle": "运行中的系统",
+      "screenshotsDescription": "来自内部员工应用的公开安全截图。详细代码库路径、会话标识和员工联系方式已故意隐藏。",
+      "knowledgeShot": "可溯源 Knowledge Assistant",
+      "adminShot": "知识运维与检索评估",
+      "scheduleShot": "需要审批的日程工作流",
+      "nextcloudTitle": "日程与 Nextcloud",
+      "nextcloudDescription": "日程功能应保留。开发环境中的 Nextcloud 目前仅在本机运行，因此远程员工尚不能访问。生产环境可通过 HTTPS 独立部署 Nextcloud，让员工访问自己的日历，而 KnowledgeHub 使用专用 Scheduler 服务账号执行 Free/Busy 查询和经批准的事件操作。"
     }
   },
   "research": {

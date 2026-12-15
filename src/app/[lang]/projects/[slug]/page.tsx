@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 
 import { AgricultureProjectsPage } from "@/components/pages/AgricultureProjectsPage";
+import { AgenticAiPlatformPage } from "@/components/pages/AgenticAiPlatformPage";
 import { ProjectDetailPage } from "@/components/pages/ProjectDetailPage";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
@@ -37,6 +38,16 @@ export default async function Page({ params }: PageProps) {
   if (slug === "agriculture-industry-research-projects") {
     return (
       <AgricultureProjectsPage
+        dictionary={dictionary}
+        project={project}
+      />
+    );
+  }
+
+  if (slug === "industrial-agentic-ai-platform") {
+    return (
+      <AgenticAiPlatformPage
+        locale={locale}
         dictionary={dictionary}
         project={project}
       />

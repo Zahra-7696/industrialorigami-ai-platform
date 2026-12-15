@@ -15,11 +15,89 @@ https://rml.industrialorigami.ai/
 
 The RML Lab remains a separate application and deployment while being integrated into the main IndustrialOrigami.AI website through the Projects navigation, Projects page, and related project content.
 
+The platform also links to the separately deployed **IOAI Multi-Agent KnowledgeHub**, a private authenticated staff application. The public website presents the project and approved screenshots; the live Hub remains staff-only and is never embedded into the public site.
+
+Recommended production URLs:
+
+```text
+Public website:        https://www.industrialorigami.ai
+Staff KnowledgeHub:    https://hub.industrialorigami.ai
+Nextcloud scheduling:  https://cloud.industrialorigami.ai
+```
+
+---
+
+## Private Staff Multi-Agent KnowledgeHub
+
+The **IOAI Multi-Agent KnowledgeHub** is an implemented internal engineering knowledge and workflow platform for authorised IndustrialOrigami.AI staff.
+
+Public project page:
+
+```text
+/[lang]/projects/industrial-agentic-ai-platform
+```
+
+The public project page explains the architecture, technologies, evaluation approach, specialist agents, source-grounded RAG, local LLM strategy, security model, scheduling workflow, and approved screenshots. It does **not** expose private repositories, source content, credentials, session IDs, staff contact data, or internal operational identifiers.
+
+### Staff-only access model
+
+- no public KnowledgeHub registration;
+- users are created by a KnowledgeHub administrator;
+- FastAPI RBAC remains authoritative;
+- the public website only provides an external link to the separate Hub login;
+- the Hub source repository remains private;
+- internal code and documents are analysed primarily through self-hosted Ollama/Qwen rather than being sent to public AI assistants as a core workflow;
+- MCP repository tools are allow-listed and read-only;
+- calendar and email side effects require explicit human approval.
+
+Website link configuration:
+
+```env
+NEXT_PUBLIC_KNOWLEDGEHUB_URL=/[lang]/staff-knowledgehub
+```
+
+During local development, this may instead point to:
+
+```env
+NEXT_PUBLIC_KNOWLEDGEHUB_URL=http://127.0.0.1:3001/login
+```
+
+The website uses this URL for the **Staff AI Hub** navigation item and home-page CTA. The live Hub should be deployed separately rather than proxied through the public website application.
+
+### KnowledgeHub capabilities currently represented publicly
+
+- structure-aware code and document ingestion;
+- BGE-M3 dense embeddings and BM25 sparse retrieval;
+- weighted hybrid fusion, reranking and parent-context expansion;
+- Qdrant local vector storage;
+- grounded answers with source citations and citation verification/repair;
+- local Ollama/Qwen answer and verification models;
+- LangGraph specialist-agent orchestration;
+- controlled MCP knowledge tools;
+- FastAPI backend with authentication and RBAC;
+- Next.js staff UI;
+- Nextcloud/CalDAV Free/Busy and approval-gated calendar lifecycle;
+- SMTP/iCalendar invitation flow with explicit send approval;
+- retrieval evaluation using MRR, Recall@K, nDCG and latency;
+- pytest, Ruff and strict mypy quality gates.
+
+### Nextcloud and scheduling
+
+Scheduling should remain part of the product. Development currently uses local Nextcloud, but production should run Nextcloud as a persistent HTTPS service such as:
+
+```text
+https://cloud.industrialorigami.ai
+```
+
+KnowledgeHub can perform Free/Busy checks and approved meeting creation through the Scheduler service account even if staff do not directly use the Nextcloud web UI. Give staff separate Nextcloud logins only when direct calendar access in Nextcloud itself is desired.
+
+Do not remove scheduling merely because the present development URLs are localhost-only.
+
 ---
 
 ## Current Status
 
-**Current stage:** Multilingual public website, project portfolio, enquiry forms, career expression-of-interest workflow, and integration with the external RML Lab platform.
+**Current stage:** Multilingual public website, project portfolio, enquiry forms, career expression-of-interest workflow, external RML Lab integration, and public presentation/linking of the private Staff Multi-Agent KnowledgeHub.
 
 Implemented:
 
@@ -49,6 +127,10 @@ Implemented:
 - RML Lab callout on the Projects page
 - RML Lab connection from the Intelligent Robotic Hand project page
 - external RML links opening in a new browser tab so both applications remain independently deployed
+- private Staff AI Hub navigation and home-page CTA
+- dedicated public KnowledgeHub project page with architecture, technologies, evaluation and security explanation
+- sanitised KnowledgeHub screenshots for public portfolio presentation
+- external Staff Hub link configured through `NEXT_PUBLIC_KNOWLEDGEHUB_URL`
 
 In progress or planned:
 
@@ -1275,3 +1357,24 @@ This website and technology platform were designed and developed by **Zahra Tora
 The project demonstrates multilingual full-stack development, artificial intelligence integration, cloud architecture, DevOps, testing, monitoring, data visualisation, server-side form handling, file upload workflows, external engineering-platform integration, and technical product design using technologies including Next.js, React, TypeScript, Node.js, Python, PostgreSQL, Docker, Kubernetes, GitHub Actions, AWS, Agentic AI, Generative AI, RAG, question-answering systems, and Large Language Models.
 
 The wider IndustrialOrigami.AI ecosystem also includes the separately deployed **RML Lab** at `https://rml.industrialorigami.ai/`, connected from this website as a live research, modelling, simulation, and engineering workspace.
+
+
+---
+
+## Staff KnowledgeHub local launcher
+
+The public website does not host the private AI runtime. The Staff KnowledgeHub buttons route to:
+
+```text
+/[lang]/staff-knowledgehub
+```
+
+That page provides two paths:
+
+1. **Already configured:** open the local Hub at `http://127.0.0.1:3001/login`.
+2. **First time on this computer:** run the one-time PowerShell bootstrap hosted at `/downloads/install-knowledgehub.ps1`.
+
+The bootstrap requires an authorised GitHub account before it can clone the private KnowledgeHub repository. The private source repository is never made public by the website.
+
+The default zero-cost runtime model is local per authorised Windows PC. Shared team scheduling requires one shared online CalDAV/Nextcloud service; separate local Nextcloud instances are not treated as one shared calendar.
+
