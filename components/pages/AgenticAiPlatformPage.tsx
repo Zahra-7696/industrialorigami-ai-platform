@@ -144,27 +144,6 @@ const labels: Record<
   },
 };
 
-const screenshots = [
-  {
-    src: "/projects/knowledgehub/knowledge-assistant.png",
-    key: "knowledge" as const,
-    width: 2048,
-    height: 819,
-  },
-  {
-    src: "/projects/knowledgehub/knowledge-operations.png",
-    key: "operations" as const,
-    width: 2048,
-    height: 1046,
-  },
-  {
-    src: "/projects/knowledgehub/schedule-workflow.png",
-    key: "scheduling" as const,
-    width: 2048,
-    height: 1267,
-  },
-];
-
 export function AgenticAiPlatformPage({
   locale,
   dictionary,
@@ -185,13 +164,13 @@ export function AgenticAiPlatformPage({
         <div className="site-container">
           <div className="overflow-hidden rounded-[2rem] border border-slate-200 bg-brand-950 shadow-xl">
             <Image
-              src="/projects/knowledgehub/knowledgehub-hero.png"
+              src="/projects/knowledgehub/knowledgehub-hero.webp"
               alt="IOAI Multi-Agent KnowledgeHub architecture visual"
               width={1536}
               height={1024}
               priority
               unoptimized
-              className="aspect-[16/7.5] h-auto w-full object-cover"
+              className="h-auto w-full object-contain"
             />
           </div>
         </div>
@@ -325,32 +304,27 @@ export function AgenticAiPlatformPage({
             centered
           />
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
-            {screenshots.map((screenshot) => (
-              <figure
-                key={screenshot.src}
-                className="overflow-hidden rounded-[2rem] border border-slate-200 bg-brand-950 shadow-xl"
-              >
-                <a
-                  href={screenshot.src}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`Open ${text[screenshot.key]} at full size`}
-                  className="block bg-brand-950"
-                >
-                  <Image
-                    src={screenshot.src}
-                    alt={text[screenshot.key]}
-                    width={screenshot.width}
-                    height={screenshot.height}
-                    unoptimized
-                    className="aspect-[16/10] h-auto w-full object-contain object-top transition hover:opacity-95"
-                  />
-                </a>
-                <figcaption className="border-t border-white/10 px-5 py-4 text-sm font-bold text-slate-200">
-                  {text[screenshot.key]}
-                </figcaption>
-              </figure>
-            ))}
+            <article className="rounded-[2rem] border border-slate-200 bg-brand-950 p-7 text-white shadow-xl">
+              <div className="text-3xl">⌕</div>
+              <h3 className="mt-5 text-xl font-black">{text.knowledge}</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Hybrid retrieval, reranking, evidence display and source-grounded answers.
+              </p>
+            </article>
+            <article className="rounded-[2rem] border border-slate-200 bg-brand-950 p-7 text-white shadow-xl">
+              <div className="text-3xl">⚙</div>
+              <h3 className="mt-5 text-xl font-black">{text.operations}</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Repository sync, index maintenance, validation and retrieval evaluation.
+              </p>
+            </article>
+            <article className="rounded-[2rem] border border-slate-200 bg-brand-950 p-7 text-white shadow-xl">
+              <div className="text-3xl">◷</div>
+              <h3 className="mt-5 text-xl font-black">{text.scheduling}</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Availability checks, slot selection and approval-gated calendar and email actions.
+              </p>
+            </article>
           </div>
         </div>
       </section>
