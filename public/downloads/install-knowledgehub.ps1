@@ -34,9 +34,7 @@ if (-not (Has-Command "py")) { Install-WingetPackage "Python.Python.3.11" "Pytho
 if (-not (Has-Command "node")) { Install-WingetPackage "OpenJS.NodeJS.LTS" "Node.js LTS" }
 
 if (-not (Has-Command "ollama")) {
-    Write-Host "Installing Ollama from ollama.com..." -ForegroundColor Cyan
-    irm https://ollama.com/install.ps1 | iex
-    Refresh-Path
+    Install-WingetPackage "Ollama.Ollama" "Ollama"
 }
 
 if (-not (Has-Command "gh")) {
