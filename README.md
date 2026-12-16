@@ -1359,22 +1359,19 @@ The project demonstrates multilingual full-stack development, artificial intelli
 The wider IndustrialOrigami.AI ecosystem also includes the separately deployed **RML Lab** at `https://rml.industrialorigami.ai/`, connected from this website as a live research, modelling, simulation, and engineering workspace.
 
 
+
 ---
 
-## Staff KnowledgeHub local launcher
+## Staff KnowledgeHub access
 
-The public website does not host the private AI runtime. The Staff KnowledgeHub buttons route to:
+The public website does not host the private AI runtime. Staff access is provided through the configured KnowledgeHub URL:
 
 ```text
-/[lang]/staff-knowledgehub
+NEXT_PUBLIC_KNOWLEDGEHUB_URL=https://hub.industrialorigami.ai/login
 ```
 
-That page provides two paths:
+The Staff KnowledgeHub button opens the separate authenticated KnowledgeHub application directly. Staff do not install Git, Python, Ollama, the KnowledgeHub repository, or local AI models on their own computers as part of the normal access flow.
 
-1. **Already configured:** open the local Hub at `http://127.0.0.1:3001/login`.
-2. **First time on this computer:** run the one-time PowerShell bootstrap hosted at `/downloads/install-knowledgehub.ps1`.
+The intended deployment model is a centrally hosted KnowledgeHub runtime on the company GX10 system (or another approved internal server), with FastAPI, Next.js, Ollama/Qwen, Qdrant, Nextcloud/CalDAV, and private repository access running there. Staff browsers connect to that hosted application over HTTPS and authenticate with approved KnowledgeHub accounts.
 
-The bootstrap requires an authorised GitHub account before it can clone the private KnowledgeHub repository. The private source repository is never made public by the website.
-
-The default zero-cost runtime model is local per authorised Windows PC. Shared team scheduling requires one shared online CalDAV/Nextcloud service; separate local Nextcloud instances are not treated as one shared calendar.
-
+Until GX10 deployment is configured, local development may still use `http://127.0.0.1:3001/login` through `NEXT_PUBLIC_KNOWLEDGEHUB_URL`, but that is a developer/testing path rather than the staff production model.
